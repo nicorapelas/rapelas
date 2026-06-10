@@ -1,0 +1,39 @@
+.practice {
+  padding: 80px 0 20px;
+}
+
+.practice__container {
+  max-width: calc(var(--container-max) + 80px);
+}
+
+.practice__heading {
+  padding: 20px 0 16px;
+  font-size: 36px;
+}
+
+.practice__body {
+  font-family: var(--font-sans);
+  font-size: 18px;
+  line-height: 28.8px;
+  color: #000;
+  padding-bottom: 20px;
+}
+
+.practice__body p {
+  margin: 0 0 1em;
+}
+
+@media (max-width: 767px) {
+  .practice {
+    padding-top: 40px;
+  }
+
+  .practice__heading {
+    padding: 13px 0 16px;
+    font-size: 36px;
+  }
+
+  .practice__body {
+    padding-bottom: 10px;
+  }
+}

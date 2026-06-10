@@ -1,0 +1,55 @@
+.journey {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px 40px 30px;
+  font-size: 120%;
+}
+
+.journey .e-con-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  max-width: calc(1148px * 1.2 + 40px);
+}
+
+.journey__heading {
+  width: 100%;
+  padding: 20px 0 16px;
+  font-size: 36px;
+  text-align: center;
+}
+
+.journey__timeline {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+.journey__timeline img {
+  width: 100%;
+  margin: 0 auto;
+}
+
+.journey__timeline--mobile {
+  display: none;
+}
+
+@media (max-width: 767px) {
+  .journey {
+    padding: 0 40px 20px;
+  }
+
+  .journey__heading {
+    padding: 13px 0 16px;
+  }
+
+  .journey__timeline--desktop {
+    display: none;
+  }
+
+  .journey__timeline--mobile {
+    display: flex;
+  }
+}

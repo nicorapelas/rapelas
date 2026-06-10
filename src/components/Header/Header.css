@@ -1,0 +1,139 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: transparent;
+  padding: 20px 0;
+  transition: background-color 0.5s ease-in-out;
+}
+
+.header--scrolled {
+  background-color: var(--color-primary);
+}
+
+.header__inner {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 16px;
+}
+
+.header__logo {
+  margin-left: -40px;
+  transform: translateX(-70px);
+}
+
+.header__logo img {
+  width: 202.23px;
+  max-width: 33%;
+}
+
+.header__toggle {
+  display: none;
+  background: transparent;
+  border: none;
+  padding: 8px;
+  cursor: pointer;
+  color: var(--color-cream);
+}
+
+.header__icon {
+  width: 24px;
+  height: 24px;
+  fill: currentColor;
+}
+
+.header__icon--close {
+  display: none;
+}
+
+.header--open .header__icon--open {
+  display: none;
+}
+
+.header--open .header__icon--close {
+  display: block;
+}
+
+.header__nav {
+  justify-self: end;
+  transform: translateX(120px);
+}
+
+.header__menu {
+  display: flex;
+  align-items: center;
+  gap: 0;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.header__menu a {
+  display: block;
+  padding: 8px 11px;
+  font-size: 16.05px;
+  font-weight: 500;
+  color: var(--color-cream);
+  position: relative;
+  transition: color 0.2s ease;
+}
+
+.header__menu a::after {
+  content: '';
+  position: absolute;
+  left: 11px;
+  right: 11px;
+  bottom: 4px;
+  height: 1px;
+  background: var(--color-cream);
+  transform: scaleX(0);
+  transition: transform 0.2s ease;
+}
+
+.header__menu a:hover::after,
+.header__menu a:focus-visible::after {
+  transform: scaleX(1);
+}
+
+@media (max-width: 1024px) {
+  .header__logo img {
+    width: 179.76px;
+    max-width: 50%;
+  }
+}
+
+@media (max-width: 767px) {
+  .header__toggle {
+    display: block;
+  }
+
+  .header__nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    transform: none;
+    background: var(--color-primary);
+    padding: 0;
+  }
+
+  .header--open .header__nav {
+    display: block;
+  }
+
+  .header__menu {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .header__menu a {
+    padding: 15px 50px;
+    border-bottom: 1px solid rgba(248, 248, 246, 0.15);
+  }
+
+  .header__menu a::after {
+    display: none;
+  }
+}
