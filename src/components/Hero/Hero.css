@@ -50,15 +50,15 @@
 
 @media (max-width: 767px) {
   .hero {
-    min-height: 338px;
+    min-height: 318px;
     align-items: flex-start;
-    background-position: -147px center;
+    background-position: -147px 0;
   }
 
   .hero__content {
-    padding: 0;
-    margin-left: -30px;
-    transform: translateX(-70px);
+    transform: none;
+    margin-left: 0;
+    padding: 0 20px;
     gap: 19px;
     justify-content: flex-start;
   }

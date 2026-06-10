@@ -104,6 +104,16 @@
 }
 
 @media (max-width: 767px) {
+  .header__logo {
+    margin-left: 0;
+    transform: none;
+  }
+
+  .header__logo img {
+    width: 140px;
+    max-width: 55vw;
+  }
+
   .header__toggle {
     display: block;
   }
